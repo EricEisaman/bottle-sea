@@ -19,9 +19,6 @@ Nothing in it is composited and nothing is retouched.*
   <a href="https://github.com/ericeisaman/bottle-sea/stargazers"><img src="https://img.shields.io/github/stars/ericeisaman/bottle-sea?style=flat&color=e9b96b" alt="GitHub stars"></a>
 </p>
 
-<p align="center">
-  <a href="https://buymeacoffee.com/prasenx"><img src="https://raw.githubusercontent.com/ericeisaman/ericeisaman/main/assets/support/bmc-button.png" alt="Buy me a coffee" height="44"></a>&nbsp;&nbsp;<a href="https://github.com/sponsors/ericeisaman"><img src="https://raw.githubusercontent.com/ericeisaman/ericeisaman/main/assets/support/github-sponsor.svg" alt="Sponsor on GitHub" height="44"></a>
-</p>
 
 **Fly it: https://ericeisaman.github.io/bottle-sea/**
 
