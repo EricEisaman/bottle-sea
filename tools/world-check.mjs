@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Copied from world-taste (github.com/StarKnightt/world-taste, MIT) with one change: it runs on the real GPU with
+// Copied from world-taste (github.com/ericeisaman/world-taste, MIT) with one change: it runs on the real GPU with
 // no software fallback, and refuses to go on otherwise.
 // world-check: opens a 3D world in a real browser, screenshots it from fixed
 // cameras, measures it, and puts it next to your reference images.
@@ -398,6 +398,6 @@ console.log(md);
 console.log(`Report: ${path.join(OUT, 'report.md')}`);
 console.log(`Contact sheet: ${path.join(OUT, 'contact-sheet.png')}`);
 if (!process.env.WORLD_TASTE_QUIET) {
-  console.log('\nmade with world-taste. if it helped your world, a star helps a lot: https://github.com/StarKnightt/world-taste');
+  console.log('\nmade with world-taste. if it helped your world, a star helps a lot: https://github.com/ericeisaman/world-taste');
 }
 process.exit(hard.length || (STRICT && warn.length) ? 1 : 0);

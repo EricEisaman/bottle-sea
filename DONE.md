@@ -1,9 +1,9 @@
 # Done
 
-- **Live:** https://starknightt.github.io/bottle-sea/
-- **Repo:** https://github.com/StarKnightt/bottle-sea
+- **Live:** https://ericeisaman.github.io/bottle-sea/
+- **Repo:** https://github.com/ericeisaman/bottle-sea
 - **Film:** [`media/bottle-sea-film.mp4`](media/bottle-sea-film.mp4), 83 s, 1920×1080, 60 fps, with the page's
-  own sound ([watch online](https://starknightt.github.io/bottle-sea/media/bottle-sea-film.mp4))
+  own sound ([watch online](https://ericeisaman.github.io/bottle-sea/media/bottle-sea-film.mp4))
 - **Stills:** the six `.jpg` files in [`media/`](media/)
 
 ## Run it

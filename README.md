@@ -14,18 +14,18 @@ behind any of it.
 Nothing in it is composited and nothing is retouched.*
 
 <p align="center">
-  <a href="https://starknightt.github.io/bottle-sea/"><img src="https://img.shields.io/badge/fly_it-live-e9b96b" alt="Fly it live"></a>
+  <a href="https://ericeisaman.github.io/bottle-sea/"><img src="https://img.shields.io/badge/fly_it-live-e9b96b" alt="Fly it live"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-e9b96b" alt="MIT license"></a>
-  <a href="https://github.com/StarKnightt/bottle-sea/stargazers"><img src="https://img.shields.io/github/stars/StarKnightt/bottle-sea?style=flat&color=e9b96b" alt="GitHub stars"></a>
+  <a href="https://github.com/ericeisaman/bottle-sea/stargazers"><img src="https://img.shields.io/github/stars/ericeisaman/bottle-sea?style=flat&color=e9b96b" alt="GitHub stars"></a>
 </p>
 
 <p align="center">
-  <a href="https://buymeacoffee.com/prasenx"><img src="https://raw.githubusercontent.com/StarKnightt/StarKnightt/main/assets/support/bmc-button.png" alt="Buy me a coffee" height="44"></a>&nbsp;&nbsp;<a href="https://github.com/sponsors/StarKnightt"><img src="https://raw.githubusercontent.com/StarKnightt/StarKnightt/main/assets/support/github-sponsor.svg" alt="Sponsor on GitHub" height="44"></a>
+  <a href="https://buymeacoffee.com/prasenx"><img src="https://raw.githubusercontent.com/ericeisaman/ericeisaman/main/assets/support/bmc-button.png" alt="Buy me a coffee" height="44"></a>&nbsp;&nbsp;<a href="https://github.com/sponsors/ericeisaman"><img src="https://raw.githubusercontent.com/ericeisaman/ericeisaman/main/assets/support/github-sponsor.svg" alt="Sponsor on GitHub" height="44"></a>
 </p>
 
-**Fly it: https://starknightt.github.io/bottle-sea/**
+**Fly it: https://ericeisaman.github.io/bottle-sea/**
 
-**Watch it: [the film, 83 seconds, 1080p60, with sound](https://starknightt.github.io/bottle-sea/media/bottle-sea-film.mp4)**
+**Watch it: [the film, 83 seconds, 1080p60, with sound](https://ericeisaman.github.io/bottle-sea/media/bottle-sea-film.mp4)**
 
 Press play to watch the film in real time with its sound. When it ends you are left at the
 windowsill: dive back in and fly the drone yourself, and pull out to the room again whenever you
@@ -46,7 +46,7 @@ straight from disk, with three.js bundled in.
 To change it:
 
 ```
-git clone https://github.com/StarKnightt/bottle-sea.git
+git clone https://github.com/ericeisaman/bottle-sea.git
 cd bottle-sea
 pnpm install
 pnpm dev        # live development server
@@ -282,14 +282,14 @@ of the page, not input to it.
 ## How it was built
 
 Claude Sonnet 5.5 built it in Claude Code from the brief in [PROMPT.md](PROMPT.md), using the
-[world-taste](https://github.com/StarKnightt/world-taste) skill for art direction. The world is a
+[world-taste](https://github.com/ericeisaman/world-taste) skill for art direction. The world is a
 limestone island coast in a bottle. The direction went from "sunlit cliffside town" to "golden hour
 coast", shot from a low drone, with the dials at realism 10, density 8 and life 8.
 
 ## Credits
 
 Built with [three.js](https://threejs.org) (MIT), Vite and Playwright. `tools/world-check.mjs` is
-from [world-taste](https://github.com/StarKnightt/world-taste) (MIT).
+from [world-taste](https://github.com/ericeisaman/world-taste) (MIT).
 
 The reference photos were used only as local visual targets while building. They are not part of the
 page, and `refs/` is not committed or shipped. All are from Wikimedia Commons (licence texts:
